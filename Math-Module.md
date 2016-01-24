@@ -15,9 +15,9 @@ Access as an array of 9 floats with .A
 ### affine_matrix4.h
 This type has some of the usual 4 by 4 matrix functions, plus some union abuse to allow you to access its members creatively. It's pretty much just a struct wrapper around an array of 12 floats. The first 9 floats represent the inner top-left 3 by 3 matrix in row-major order, then the last 3 floats represent the first three components of the rightmost column, top-to-bottom. Since it is meant to represent an affine matrix, the last row is not explicitly stored, but is implied to be <0, 0, 0, 1>.
 
-Access as a matrix3 with .a
+Access the upper-left inner matrix3 with .a
 
-Access the inner matrix3 as an array of 9 floats with .A, or .a.A (but why would you?)
+Access the upper-left inner matrix3 as an array of 9 floats with .A, or .a.A (but why would you?)
 
 Access the first three elements of the final column as an array of 3 floats with .T
 
