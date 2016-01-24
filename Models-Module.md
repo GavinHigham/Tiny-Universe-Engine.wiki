@@ -1,0 +1,3 @@
+The models module is pretty much just a couple of awk scripts which kind of parse .ply model files, and stick them into generated models.c and models.h source files. This will not be heavily documented because it is very subject to change.
+
+Running make in the directory will take all the .ply files in the /source_models directory, and convert them into vertex attribute arrays. The models.c file will store the actual arrays, whereas the models.h file will store their declarations, so that they can be accessed from other source files.
